@@ -16,7 +16,7 @@ Response Body:
 
 ```json
 {
-	"trees": BitByteTree[],
+    "trees": BitByteTree[],
     "error": nullable
 }
 ```
@@ -37,7 +37,7 @@ Response Body:
 
 ```json
 {
-	"tree": BitByteTree,
+    "tree": BitByteTree,
     "error": nullable
 }
 ```
@@ -65,7 +65,7 @@ Response Body:
 
 ```json
 {
-	"tree": BitByteTreeSimple,
+    "tree": BitByteTreeSimple,
     "error": nullable
 }
 ```
@@ -89,7 +89,7 @@ Response Body:
 
 ```json
 {
-	"tree": BitByteTreeSimple,
+    "tree": BitByteTreeSimple,
     "error": nullable
 }
 ```
