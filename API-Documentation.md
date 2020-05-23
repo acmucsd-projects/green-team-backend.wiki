@@ -82,6 +82,7 @@ Request:
 
 - `multipart/form-data` request body
 - `"image": File`
+- `"id": Integer`
 
 
 
