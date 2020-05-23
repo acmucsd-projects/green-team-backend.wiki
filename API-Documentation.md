@@ -4,7 +4,7 @@
 
 ## Trees
 
-##### `GET /trees/`
+### `GET /trees/`
 
 Gets all `BitByteTree`s sorted in ascending alphabetical order and all `BitByteNode`s belonging to each of those trees
 
@@ -23,7 +23,7 @@ Response Body:
 
 
 
-##### `GET /trees/:id `
+### `GET /trees/:id `
 
 Gets a specific `BitByteTree` and all its `BitByteNode`s by the `BitByteTree`'s `id`
 
@@ -44,7 +44,7 @@ Response Body:
 
 
 
-##### `POST /trees/points`
+### `POST /trees/points`
 
 Increments a specific `BitByteTree`'s `points` field by the number of points provided. Response does not return `BitByteNode`s of tree.
 
@@ -72,7 +72,7 @@ Response Body:
 
 
 
-##### `POST /trees/picture`
+### `POST /trees/picture`
 
 Updates a `BitByteTree`'s profile picture given a file in the request body.
 
@@ -96,7 +96,7 @@ Response Body:
 
 
 
-##### `PUT /tree/:id`
+### `PUT /tree/:id`
 
 Updates a `BitByteTree`'s fields given the desired fields in the request body. All fields in request are optional.
 
@@ -131,7 +131,7 @@ Response:
 
 
 
-##### `GET /nodes/`
+### `GET /nodes/`
 
 Gets all `BitByteNode`s in no particular order
 
@@ -150,7 +150,7 @@ Response:
 
 
 
-##### `GET /nodes/:id`
+### `GET /nodes/:id`
 
 Gets a `BitByteNode` by its id
 
@@ -171,7 +171,7 @@ Response:
 
 
 
-##### `GET /nodes/:id/children`
+### `GET /nodes/:id/children`
 
 Gets all children of a particular `BitByteNode`, including itself.
 
@@ -192,7 +192,7 @@ Response:
 
 
 
-##### `POST /nodes/`
+### `POST /nodes/`
 
 Creates a `BitByteNode`, as well as a `BitByteTree` if the `BitByteNode`'s `tree_name` does not currently exist as a `BitByteTree`.
 
